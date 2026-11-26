@@ -3,6 +3,17 @@
     "description": "A provider-based LINQ-style query library for PHP",
     "type": "library",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "Raymond Chong",
+            "homepage": "https://github.com/mathsgod"
+        }
+    ],
+    "keywords": ["linq", "query", "enumerable", "queryable", "expression-tree"],
+    "support": {
+        "issues": "https://github.com/mathsgod/light-linq/issues",
+        "source": "https://github.com/mathsgod/light-linq"
+    },
     "require": {
         "php": ">=8.3",
         "mathsgod/light-collections": "^1.0",
