@@ -286,7 +286,7 @@ See the [Lookup guide](docs/enumerable.md#tolookup建立唯讀分組索引).
 
 ## LINQ to XML migration
 
-XML support now lives in the separate [mathsgod/php-xml](https://github.com/mathsgod/light-xml)
+XML support now lives in the separate [mathsgod/light-xml](https://github.com/mathsgod/light-xml)
 package. Install that package and replace `Light\Linq\Xml` imports with
 `Light\Xml\Linq`. The old XML classes are removed; light-linq no longer requires
 `ext-dom`. Existing XML querying APIs are available in php-xml together with
